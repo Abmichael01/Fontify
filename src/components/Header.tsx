@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CheckCircle2, Stars, Menu, X } from "lucide-react";
+import { Stars, Menu, X, Type } from "lucide-react";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -7,8 +7,8 @@ export default function Header() {
   return (
     <header className="flex justify-between items-center px-4 sm:px-8 md:px-10 py-4 sm:py-5 relative z-[9999] bg-transparent">
       <h2 className="text-white font-semibold text-lg flex gap-1 items-center z-20">
-        <CheckCircle2 className="fill-white stroke-[#1359d1] size-[32px] sm:size-[36px] md:size-[40px]" />
-        Zahid
+        <Type className="size-[32px] sm:size-[36px] md:size-[40px]" />
+        Fontify
       </h2>
       {/* Hamburger menu for mobile */}
       <button
@@ -20,39 +20,39 @@ export default function Header() {
       </button>
       {/* Desktop nav */}
       <nav className="hidden md:flex text-white/80 text-sm font-medium gap-5 items-center">
-        <a href="#" className="flex items-center gap-[4px]">
-          Products <Stars className="size-[14px] text-[#fef24e]" />
+        <a href="#fonts" className="flex items-center gap-[4px]">
+          Fonts <Stars className="size-[14px] text-[#fef24e]" />
         </a>
-        <a href="#p">Pricing</a>
-        <a href="#">Intergration</a>
-        <a href="#">Resources</a>
+        <a href="#designers">Designers</a>
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
       </nav>
       <div className="hidden md:flex gap-3">
         <button className="text-sm font-medium bg-white text-foreground/80 px-5 py-2 rounded-full shadow-lg">
           Sign In
         </button>
         <button className="text-sm font-medium bg-[#fef24e] text-foreground/80 px-5 py-2 rounded-full shadow-lg">
-          Get Access
+          Submit Font
         </button>
       </div>
       {/* Mobile menu */}
       {open && (
-        <div className="fixed inset-0 bg-[#1359d1]/95 flex flex-col items-center justify-center gap-8 md:hidden transition-all">
+        <div className="fixed inset-0 bg-[#000]/95 flex flex-col items-center justify-center gap-8 md:hidden transition-all">
           <nav className="flex flex-col gap-6 text-white text-lg font-medium items-center">
             <a
-              href="#"
+              href="#fonts"
               className="flex items-center gap-2"
               onClick={() => setOpen(false)}
             >
-              Products <Stars className="size-[18px] text-[#fef24e]" />
+              Fonts <Stars className="size-[18px] text-[#fef24e]" />
             </a>
-            <a href="#p" onClick={() => setOpen(false)}>
-              Pricing
+            <a href="#designers" onClick={() => setOpen(false)}>
+              Designers
             </a>
-            <a href="#" onClick={() => setOpen(false)}>
-              Intergration
+            <a href="#about" onClick={() => setOpen(false)}>
+              About
             </a>
-            <a href="#" onClick={() => setOpen(false)}>
+            <a href="#resources" onClick={() => setOpen(false)}>
               Resources
             </a>
           </nav>
@@ -61,7 +61,7 @@ export default function Header() {
               Sign In
             </button>
             <button className="text-base font-medium bg-[#fef24e] text-foreground/80 px-5 py-2 rounded-full shadow-lg w-full">
-              Get Access
+              Submit Font
             </button>
           </div>
         </div>
